@@ -1,4 +1,4 @@
-# auto-release
+# Auto Release
 Tool to update, build &amp; push docker images.
 
 ### Features
