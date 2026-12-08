@@ -9,6 +9,7 @@ Tool to update, build &amp; push docker images.
 - When `AutoRelease` is enabled, publish a GitHub release with generated
   release notes after all tracked images are built and pushed. If the
   version tag does not already exist, GitHub CLI creates it.
+- Runs Ansible **TODO**
 
 ### Usage
 In `cmd/main.go`, set the Compose file path, service name, Makefile path,
